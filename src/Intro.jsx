@@ -30,10 +30,9 @@ const handleChange =(eventKey) =>{
             </h1>
             </div>
             <FadeinSection>
-            <div className="intro-title">I often create stuff</div>
+            <div className="intro-title">I like to analyze </div>
             <div className="intro-subtitle">
-              I`m a Network/Software Engineer based in Tokyo
-              i`m interested in Front End
+              I`m a Data Scientest based in Tokyo
             </div>
             <div className="intro-contact">
             <a 
