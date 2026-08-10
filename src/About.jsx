@@ -16,15 +16,14 @@ function About ()  {
 
     const one = (
         <p>
-            I am currently a SoftWare/Network Engineer working in Japan
-            and I have a experience of living in America for 8 years
+            I am a Data Scientest working in Japan
         </p>
 
     );
 
     const two =(
         <p>
-            Outside of work, Im interseted in making developments by my own.
+            Outside of work, Im interseted in analysising data from Kaggle or other sites.
             I also like to play video games and read books
         </p>
     );
@@ -32,12 +31,13 @@ function About ()  {
     const desc_items = [one, two];
 
     const tech_stack =[
-        "CCNA",
-        "Javascript",
+        "Python",
+        "Oracle SQL",
+        "Postgresql",
+        "Data Analysis",
+        "Machine Learning",
         "React",
         "HTML & CSS",
-        "Python",
-        "Django",
     ];
 
     const tech_items = tech_stack.map(stack => <li>{stack}</li>);

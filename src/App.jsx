@@ -14,7 +14,6 @@ function App(){
             <div id="content">
             <Intro></Intro>
             <About></About>
-            <Experience></Experience>
             <Project></Project>
             </div>
             <SidebarNav />

@@ -1,7 +1,6 @@
 import React, {useState} from "react";
 import GitHubIcon from "@mui/icons-material/GitHub";
-import SportsEsportsIcon from '@mui/icons-material/SportsEsports';
-import BookIcon from '@mui/icons-material/Book';
+import DatasetLinkedIcon from '@mui/icons-material/DatasetLinked';
 
 function ExternalLinks (props){
     const [setState] = useState({
@@ -27,23 +26,14 @@ function ExternalLinks (props){
                  }}
                  ></GitHubIcon>
             </a>
-            <a className="gamming-icon" href={props.gammingLink}>
-                <SportsEsportsIcon
+            <a className="Data-icon" href={props.dataLink}>
+                <DatasetLinkedIcon
                  style={{
                     fontSize: 20,
                     color: "red"
                  }}
-                 ></SportsEsportsIcon>
+                 ></DatasetLinkedIcon>
             </a>
-            <a className="reading-icon" href={props.readingLink}>
-                <BookIcon
-                 style={{
-                    fontSize: 20,
-                    color: "red"
-                 }}
-                 ></BookIcon>
-            </a>
-
         </span>
         </div>
     )

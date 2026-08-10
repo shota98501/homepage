@@ -16,26 +16,17 @@ function Projects (){
     });
     
     const projects ={
-        "TodoProject":{
-            title: "todoproject",
-            desc:
-            "A simple Todo Software to not lose tracks of your works",
-            techstack: "Django",
-            link: "https://github.com/shota98501/todoproject"
+        "ChocolateSales":{
+            title: "Chocolate Sales",
+            link: "https://www.kaggle.com/code/shotasakuma/chocolate-sales"
         },
-        "SNSProject":{
-            title:"snsproject",
-            desc:
-            "Got inspired from the movie Social Network",
-            techstack: "Django",
-            link:"https://github.com/shota98501/snsproject"
+        "RetailSalesSQL":{
+            title:"Retail Sales SQL",
+            link:"https://www.kaggle.com/code/shotasakuma/retail-sales-sql"
         },
-        "HomepageProject":{
-            title:"homepageproject",
-            desc:
-            "The HomePage you're looking at!",
-            techstack: "React",
-            link:"https://github.com/shota98501/shotashomepage/tree/master"
+        "RetailSalesPython":{
+            title:"Retail Sales Python",
+            link:"https://www.kaggle.com/code/shotasakuma/retail-sales-python"
         },
     };
 
@@ -45,7 +36,7 @@ function Projects (){
     >
         <div id="projects">
             <div className="section-header ">
-                <span className="section-title">/ software-creations</span>
+                <span className="section-title">/ Kaggle_Project</span>
             </div>
             <div className="project-container">
                 <ul className="projects-grid">
@@ -60,6 +51,7 @@ function Projects (){
                                 </div>
                                 <ExternalLinks
                                  githubLink={projects[key]["link"]}
+                                 dataLink={projects[key]["link"]}
                                  >
                                 </ExternalLinks>
                             </div>
