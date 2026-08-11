@@ -16,14 +16,14 @@ function About ()  {
 
     const one = (
         <p>
-            I am a Data Scientest working in Japan
+            I am a Engineer working in Japan
         </p>
 
     );
 
     const two =(
         <p>
-            Outside of work, Im interseted in analysising data from Kaggle or other sites.
+            Outside of work, I am interseted in analysising data from Kaggle or other sites.
             I also like to play video games and read books
         </p>
     );
@@ -35,7 +35,7 @@ function About ()  {
         "Oracle SQL",
         "Postgresql",
         "Data Analysis",
-        "Machine Learning",
+        "ML",
         "React",
         "HTML & CSS",
     ];

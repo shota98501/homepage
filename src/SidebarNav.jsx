@@ -10,7 +10,7 @@ function SidebarNav(){
     const links = [
         <a href="#intro">/home</a>,
         <a href="#about">/who am i</a>,
-        <a href="#experience">/experience</a>,
+        <a href="#github">/my work pace</a>,
         <a href="#projects">/projects</a>,
     ];
 

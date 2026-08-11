@@ -18,15 +18,18 @@ function Projects (){
     const projects ={
         "ChocolateSales":{
             title: "Chocolate Sales",
-            link: "https://www.kaggle.com/code/shotasakuma/chocolate-sales"
+            githublink: "https://github.com/shota98501/workspace/tree/main/Project/2026/End/Chocolate_Sales_2022_2023_end/Data_Analysis",
+            kagglelink: "https://www.kaggle.com/code/shotasakuma/chocolate-sales"
         },
         "RetailSalesSQL":{
             title:"Retail Sales SQL",
-            link:"https://www.kaggle.com/code/shotasakuma/retail-sales-sql"
+            githublink: "https://github.com/shota98501/workspace/tree/main/Project/2026/End/retail_sales_dataset_end/Data_Analysis",
+            kagglelink:"https://www.kaggle.com/code/shotasakuma/retail-sales-sql"
         },
         "RetailSalesPython":{
             title:"Retail Sales Python",
-            link:"https://www.kaggle.com/code/shotasakuma/retail-sales-python"
+            githublink: "https://github.com/shota98501/workspace/tree/main/Project/2026/End/retail_sales_dataset_end/Data_Analysis",
+            kagglelink:"https://www.kaggle.com/code/shotasakuma/retail-sales-python"
         },
     };
 
@@ -50,8 +53,8 @@ function Projects (){
                                     ></FolderOpenIcon>
                                 </div>
                                 <ExternalLinks
-                                 githubLink={projects[key]["link"]}
-                                 dataLink={projects[key]["link"]}
+                                 githubLink={projects[key]["githublink"]}
+                                 dataLink={projects[key]["kagglelink"]}
                                  >
                                 </ExternalLinks>
                             </div>

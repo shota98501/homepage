@@ -1,8 +1,9 @@
 import React from "react";
 import Intro from './Intro';
 import About from './About';
-import Experience from './Experience'
+import Github from "./GIthub";
 import Project from './Project';
+import ProjectsOther from "./Project_Other";
 import SidebarNav from "./SidebarNav";
 import "./App.css";
 
@@ -14,7 +15,9 @@ function App(){
             <div id="content">
             <Intro></Intro>
             <About></About>
+            <Github></Github>
             <Project></Project>
+            <ProjectsOther></ProjectsOther>
             </div>
             <SidebarNav />
         </div>
