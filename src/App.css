@@ -78,6 +78,29 @@ html{
     font-weight: bold;
 }
 
+.language-switch {
+  position: fixed;
+  top: 25px;
+  right: 30px;
+  z-index: 1000;
+}
+
+.language-switch button {
+  background: transparent;
+  border: 1px solid #f3172d;
+  color: #f3172d;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.language-switch button:hover {
+  background: #f3172d;
+  color: white;
+}
+
 @media only screen and (max-width: 600px){
     .App {
         flex-direction: column;
