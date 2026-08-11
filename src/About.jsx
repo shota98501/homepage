@@ -16,15 +16,15 @@ function About ()  {
 
     const one = (
         <p>
-            I am a Engineer working in Japan
+            I am an engineer based in Japan with a strong interest in data analytics and data science.
         </p>
 
     );
 
     const two =(
         <p>
-            Outside of work, I am interseted in analysising data from Kaggle or other sites.
-            I also like to play video games and read books
+            Outside of work, I enjoy analyzing datasets from Kaggle and building data analytics projects. 
+            I also enjoy video games and reading.
         </p>
     );
 
@@ -32,8 +32,10 @@ function About ()  {
 
     const tech_stack =[
         "Python",
-        "Oracle SQL",
-        "Postgresql",
+        "SQL",
+        "PostgreSQL",
+        "Pandas",
+        "Power BI",
         "Data Analysis",
         "ML",
         "React",
