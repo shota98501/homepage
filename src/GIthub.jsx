@@ -1,16 +1,21 @@
 import React from 'react';
 import FadeinSection from './FadeinSection';
 import { GitHubCalendar } from 'react-github-calendar';
+import translations from "./Translations";
 import './Github.css'
 
-function Github() {
+function Github({language}) {
+    const t = translations[language].github;
+
     return(
         <div
         id="github"
         >
         <FadeinSection>
             <div className='section-header'>
-                <span className="section-title">/ My Work Pace </span> 
+                <span className="section-title">
+                    {t.title}
+                </span> 
             </div>
                     <GitHubCalendar
                     username="shota98501" 

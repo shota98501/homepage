@@ -2,11 +2,14 @@ import React, { useState } from "react";
 import TypeWriter from './TypeWriter';
 import EmailIcon from '@mui/icons-material/Email';
 import FadeinSection from './FadeinSection';
+import translations from "./Translations";
 import "./Intro.css";
 
 
 
-function Intro ()  {
+function Intro ({language})  {
+  const t = translations[language].intro;
+  
   const [setState] = useState({
     expanded: true,
     activeKey: "1",
@@ -30,15 +33,14 @@ const handleChange =(eventKey) =>{
             </h1>
             </div>
             <FadeinSection>
-            <div className="intro-title">I like to analyze datas </div>
             <div className="intro-subtitle">
-              I`m a Engineer based in Tokyo
+            {t.description}
             </div>
             <div className="intro-contact">
             <a 
             href="mailto:ak.st98501@gmail.com">
             <EmailIcon></EmailIcon>
-            {"Text me"}
+            {t.contact}
             </a>
             </div>
             </FadeinSection>

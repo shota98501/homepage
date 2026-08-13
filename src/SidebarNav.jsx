@@ -2,16 +2,27 @@ import React from "react";
 import {Sidenav} from "rsuite";
 import EmailIcon from '@mui/icons-material/Email';
 import GitHubIcon from '@mui/icons-material/GitHub';
+import translations from "./Translations";
 import "./SidebarNav.css";
 
 const isMobile = window.innerWidth < 600;
 
-function SidebarNav(){
+function SidebarNav({language}){
+    const t = translations[language].sidebar;
+
     const links = [
-        <a href="#intro">/home</a>,
-        <a href="#about">/who am i</a>,
-        <a href="#github">/my work pace</a>,
-        <a href="#projects">/projects</a>,
+        <a href="#intro">
+            {t.home}
+        </a>,
+        <a href="#about">
+            {t.about}
+        </a>,
+        <a href="#github">
+            {t.github}
+        </a>,
+        <a href="#projects">
+            {t.projects}
+        </a>,
     ];
 
     return(

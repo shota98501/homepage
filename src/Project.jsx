@@ -39,7 +39,7 @@ function Projects (){
     >
         <div id="projects">
             <div className="section-header ">
-                <span className="section-title">/ Kaggle_Project</span>
+                <span className="section-title">/ Kaggle </span>
             </div>
             <div className="project-container">
                 <ul className="projects-grid">

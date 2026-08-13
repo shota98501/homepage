@@ -3,8 +3,10 @@ import FolderOpenIcon from '@mui/icons-material/FolderOpen';
 import FadeinSection from './FadeinSection';
 import "./Project_Other.css"
 import ExternalLinks from './ExternalLinks';
+import translations from "./Translations";
 
-function ProjectsOther (){
+function ProjectsOther ({language}){
+    const t = translations[language].projects;
     const [setState] = useState({
         expanded: true,
         activeKey: "1",
@@ -28,7 +30,9 @@ function ProjectsOther (){
     >
         <div id="projectsother">
             <div className="section-header ">
-                <span className="section-title">/ Other_Projects</span>
+                <span className="section-title">
+                    {t.title}
+                </span>
             </div>
             <div className="project-container">
                 <ul className="projects-grid">

@@ -7,6 +7,7 @@ const translations = {
       name: "Shota Sakuma",
       description:
         "I am an engineer based in Japan with a strong interest in data analytics and data science.",
+      contact: "Text me",
     },
 
     about: {
@@ -18,12 +19,20 @@ const translations = {
     },
 
     github: {
-      title: "/ github activity",
+      title: "/ GitHub activity",
     },
 
     projects: {
       title: "/ projects",
     },
+
+    sidebar: {
+      home: "/ home",
+      about: "/ who am i",
+      github: "/ github activity",
+      projects: "/ projects",
+    },
+
   },
 
   ja: {
@@ -32,6 +41,7 @@ const translations = {
       name: "佐久間 翔太",
       description:
         "日本でエンジニアとして働きながら、データ分析・データサイエンスを学んでいます。",
+      contact: "連絡先",
     },
 
     about: {
@@ -47,8 +57,16 @@ const translations = {
     },
 
     projects: {
-      title: "/ プロジェクト",
+      title: "/ その他",
     },
+
+    sidebar: {
+      home: "/ ホーム",
+      about: "/ 自己紹介",
+      github: "/ GitHub 活動",
+      projects: "/ プロジェクト",
+    },
+
   },
 };
 
