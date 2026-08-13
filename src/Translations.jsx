@@ -23,7 +23,7 @@ const translations = {
     },
 
     projects: {
-      title: "/ projects",
+      title: "/ Others",
     },
 
     sidebar: {
